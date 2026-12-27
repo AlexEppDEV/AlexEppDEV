@@ -2,11 +2,19 @@
 
 # Hallo, ich bin Alex
 
-**Frontend Developer in Weiterbildung · CNC-Programmierer (Fräsen, 5-Achs)**
+**Frontend Developer in Weiterbildung · CNC-Programmierer mit 20 Jahren Erfahrung**
 
 </div>
 
-Ich bin gelernter CNC-Programmierer mit Schwerpunkt auf Heidenhain-Steuerungen und mache eine Weiterbildung zum Frontend Developer bei der Developer Akademie (geplanter Abschluss: Sommer 2027). Mich interessiert die Verbindung von beidem: Software für Fertigung und Industrie.
+Ich bin gelernter Zerspanungsmechaniker (IHK, Fachrichtung Fräsen, 2006) und arbeite seit 20 Jahren als CNC-Programmierer mit Schwerpunkt auf Heidenhain-Steuerungen. Aktuell mache ich eine Weiterbildung zum Frontend Developer bei der Developer Akademie (geplanter Abschluss: Sommer 2027). Mich interessiert die Verbindung von beidem: Software für Fertigung und Industrie.
+
+## Automatisierung und Industrie 4.0
+
+**Automatisierte Serienfertigung mit Beladeroboter (2018–2020)**
+
+- **Ergebnis:** 14 Stunden mannlose Fertigung in Spät- und Nachtschicht
+- **Anlage:** CNC-Fräsmaschine mit Heidenhain TNC 640 und RoboJob-Beladesystem mit Fanuc-Roboter
+- **Mein Anteil:** praktische Umsetzung im Zweierteam mit dem Teamleiter: CNC-Programmierung, Einrichtung der Maschine und des Roboters über die RoboJob-Oberfläche
 
 ## Projekte
 
@@ -92,4 +100,3 @@ Ich bin gelernter CNC-Programmierer mit Schwerpunkt auf Heidenhain-Steuerungen u
 - Einzelteilfertigung und Sondermaschinenbau
 - Fehlersuche an der Steuerung und Analyse von Werkzeugbrüchen
 - 3 Jahre Instandsetzung von Extrusionsdüsen (2020–2023): Nachfräsen, Reparatur und Anpassung von Bauteilen
-
